@@ -2,6 +2,6 @@ package com.test;
 
 public class Main {
     static void main() {
-        IO.println("Hello World!");
+        IO.println("Hello World");
     }
 }
